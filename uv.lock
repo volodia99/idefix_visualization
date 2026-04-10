@@ -488,11 +488,11 @@ wheels = [
 
 [[package]]
 name = "inifix"
-version = "6.1.1"
+version = "6.1.2"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/a4/f4/78dba28215b7ba1c489c7e6ccaf6fe3fbc88cd394b6c0193fe3622c31b12/inifix-6.1.1.tar.gz", hash = "sha256:31770998f6fb6c5faf708f64a01986d8f3f641b2d663dc6ca4782ec9222e1899", size = 39108, upload-time = "2025-04-14T10:00:34.616Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2c/3d/ad54d3d791ce634a4f913c8a258ab548d3b4e23dee4bdffb16fe7d34c46f/inifix-6.1.2.tar.gz", hash = "sha256:b172f98b24180a401cdf6591a55d348c0ac5e80d4631445b59ba6f9c7e27f166", size = 39590, upload-time = "2026-04-01T17:16:17.206Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8b/eb/064be5405b5fd53bed5864f0f8c782c0144331ff43c7ecddbf5250b83282/inifix-6.1.1-py3-none-any.whl", hash = "sha256:defa6bbfeef815e1db6456e62b83956aeeffb449b0aa348307634019567cc4c8", size = 28829, upload-time = "2025-04-14T10:00:33.123Z" },
+    { url = "https://files.pythonhosted.org/packages/7b/65/4e6f4873f50c544461033e91f690b39fbf569a76365c20553c43eef15e99/inifix-6.1.2-py3-none-any.whl", hash = "sha256:097645fecbab5b57e7e3302d6b734aff59dd8892d3c665af172e7474fabd4ca3", size = 28899, upload-time = "2026-04-01T17:16:15.499Z" },
 ]
 
 [[package]]
@@ -1114,16 +1114,17 @@ wheels = [
 
 [[package]]
 name = "nonos"
-version = "0.19.1"
+version = "0.20.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "inifix" },
     { name = "matplotlib" },
     { name = "numpy" },
+    { name = "packaging" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/16/59/44b6a73bebbeeae0e2066d8c7e292aa6dfb47cea3e0b9416ebf72defd9fc/nonos-0.19.1.tar.gz", hash = "sha256:ae83b909c207bec1664c4dd3a57f449feb5dff8b06dd9f98e8fbc5a473530c6f", size = 44359, upload-time = "2025-12-10T15:56:45.733Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2f/0b/c4d318b68c45990cd33e8c78c679fc277e74e3b153f0f1b770442e2089ac/nonos-0.20.0.tar.gz", hash = "sha256:57211d0333d59d2f486a5d0789f42b1f3e4e566f8ad8f21a32ed97a218d5be8a", size = 48969, upload-time = "2026-02-27T15:48:07.475Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f4/05/eea320f8018258046abc56da2c71e7a780ab2f3decd4fde8890d103407b9/nonos-0.19.1-py3-none-any.whl", hash = "sha256:12b14aa5a36c287d3059deee05e1943cadb2a31b10531122966a6fcbc67b6f66", size = 46666, upload-time = "2025-12-10T15:56:44.605Z" },
+    { url = "https://files.pythonhosted.org/packages/b4/6e/d4a9e9b3b7f275b5ae2904fe051aebf7dc018e2ecfe9d8bfe4439a4fcf27/nonos-0.20.0-py3-none-any.whl", hash = "sha256:f0610c5a8b4e070c38efe157c480fad9e049142bed2d124e4da337618fcee403", size = 52546, upload-time = "2026-02-27T15:48:06.37Z" },
 ]
 
 [[package]]
